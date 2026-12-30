@@ -1,0 +1,21 @@
+[package]
+name = "linux-virt"
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+description = "Menu bar control for an Ubuntu Server VM on Apple's container machine"
+publish = false
+
+[dependencies]
+dispatch2 = "0.3"
+objc2 = "0.6"
+objc2-app-kit = "0.3"
+objc2-foundation = "0.3"
+objc2-service-management = "0.3"
+serde_json = "1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+strip = true
